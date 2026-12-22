@@ -1,0 +1,120 @@
+.b1{
+    background-image: url(resimler/Shape.png);
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+    
+}
+.b1-navbar{
+    background-color: transparent !important;
+}
+.b1 .nav-link{
+    color: white;
+}
+.orta{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    padding: 150px;
+    
+}
+.orta h1{
+    font-size: 80px;
+    color: white;
+}
+.orta p{
+    color: white;
+}
+.b2{
+    background-image: url(resimler/Vector\ Smart\ Object\ \(Double\ Click\ to\ Edit\).png);
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+}
+.yazi1 h1{
+    text-align: center;
+    padding-top: 110px;
+    font-size: 80px;
+}
+.yazi1 p{
+    text-align: center;
+
+}
+.b3{
+    background-image: url(resimler/Vector\ Smart\ Objectt\ \(Double\ Click\ to\ Edit\).png);
+    background-color: #333;
+    background-size: cover;
+    width: 100%;
+    height: 730px;
+}
+.b3 img{
+    text-align: center;
+    margin-top: 60px;
+    margin-left: 400px;
+}
+.b3 h1{
+    color: white;
+    margin-top: 270px;
+}
+.b3 p{
+    color: white;
+}
+.yazi2{
+    text-align: center;
+    padding-top: 60px;
+    font-weight: bolder;
+    
+}
+.kutu{
+    width: 300px;
+    height: 300px;
+    border: 8px solid;
+    text-align: center;
+}
+.b4{
+    background-image: url(resimler/Vector\ Smart\ Objectt\ \(Double\ Click\ to\ Edit\).png);
+    background-color: #333;
+    background-size: cover;
+    width: 100%;
+    height: 730px;
+}
+.b4 h1{
+    color: white;
+    margin-top: 270px;
+    margin-left: 400px;
+}
+.b4 p{
+    margin-top: 50px;
+    color: white;
+    margin-left: 400px;
+}
+.b4 h5{
+    margin-top: 50px;
+    margin-left: 400px;
+}
+.b4 img{
+    margin-top: 50px;
+}
+.b5{
+    background-image: url(resimler/Shapex.png);
+    background-color: #333;
+    background-size: cover;
+    width: 100%;
+    height: 730px;
+}
+.ilginc{
+    width: 600px;
+}
+.b6{
+    background-color: rgb(29, 28, 28);
+    background-size: cover;
+    width: 100%;
+    height: 730px;
+
+}
+.yazi6{
+    color: white;
+    margin-top: 300px;    
+}
